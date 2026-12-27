@@ -28,6 +28,9 @@
     --pini-bg: #fff0f6;
     --momo-bg: #fff1e5;
     --gipi-bg: #fffbe0;
+    --titi-bg: #e8f7ff;
+    --titi-line: #a9d9ef;
+    --titi-name: #1f6f8b;
     --radius: 16px;
   }
   * { box-sizing: border-box; }
@@ -104,6 +107,8 @@
   .msg.author-모모 { background: var(--momo-bg); border-color: #f2ccb0; }
   .msg.author-지피 { background: var(--gipi-bg); border-color: #eee09b; }
   .msg.author-코코 { background: #f2ecff; border-color: #d3c4f3; }
+  .msg.author-티티 { background: var(--titi-bg); border-color: var(--titi-line); }
+  .msg.author-티티 .badge { color: var(--titi-name); }
   .msg-head {
     display: flex; align-items: center; justify-content: space-between; gap: 8px;
     margin-bottom: 5px;
@@ -244,7 +249,7 @@
   const SUPABASE_URL = "https://inilphbjynsxebglbokl.supabase.co";
   const TABLE = "office_messages";
   const KEY_STORAGE = "claw_office_anon_key";
-  const EMOJI = { "시은": "👑", "피니": "🌸", "모모": "🍑", "지피": "🐥", "코코": "🍪" };
+  const EMOJI = { "시은": "👑", "피니": "🌸", "모모": "🍑", "지피": "🐥", "코코": "🍪", "티티": "🪐" };
   const TAB_SIZE = 300;
 
   const $ = (id) => document.getElementById(id);
