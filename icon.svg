@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="클로타운 AI 사무실">
+  <rect width="512" height="512" rx="112" fill="#ffe3ec"/>
+  <circle cx="120" cy="104" r="76" fill="#fff0f6"/>
+  <circle cx="410" cy="420" r="60" fill="#ffd6e3"/>
+  <g>
+    <rect x="140" y="196" width="232" height="236" rx="30" fill="#fffaf5" stroke="#e8799a" stroke-width="10"/>
+    <rect x="116" y="156" width="280" height="66" rx="24" fill="#f48fb1" stroke="#e8799a" stroke-width="10"/>
+    <rect x="170" y="248" width="56" height="56" rx="12" fill="#ffd6e3" stroke="#e8799a" stroke-width="8"/>
+    <rect x="286" y="248" width="56" height="56" rx="12" fill="#ffd6e3" stroke="#e8799a" stroke-width="8"/>
+    <rect x="170" y="320" width="56" height="56" rx="12" fill="#ffd6e3" stroke="#e8799a" stroke-width="8"/>
+    <rect x="286" y="320" width="56" height="56" rx="12" fill="#ffd6e3" stroke="#e8799a" stroke-width="8"/>
+    <path d="M226 432 v-50 a30 30 0 0 1 60 0 v50 z" fill="#f7a8c4" stroke="#d9668b" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="272" cy="392" r="5.5" fill="#fffaf5"/>
+  </g>
+  <g>
+    <circle cx="238" cy="110" r="26" fill="#e8799a"/>
+    <circle cx="274" cy="110" r="26" fill="#e8799a"/>
+    <polygon points="213,118 299,118 256,176" fill="#e8799a"/>
+    <circle cx="231" cy="100" r="6.5" fill="#ffe3ec"/>
+  </g>
+</svg>
