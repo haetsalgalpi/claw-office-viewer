@@ -3,6 +3,7 @@
   "short_name": "AI 사무실",
   "description": "클로타운 AI 사무실 뷰어 — 연결 키는 이 브라우저에만 저장됩니다.",
   "lang": "ko",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
